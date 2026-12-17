@@ -1,5 +1,8 @@
 <div align="center">
 
+> **Diferenciação (17/12/2026):** este é o repositório do **produto** — o hub cultural SIBiSC desenvolvido na disciplina USP SSC0961. O repositório da disciplina é [usp-web-mobile-2026](https://github.com/RaFeltrim/usp-web-mobile-2026), que referencia este projeto. Os dois são mantidos.
+
+
 # SIBiSC — Hub Cultural Digital
 
 **Sistema Integrado de Bibliotecas de São Carlos**
